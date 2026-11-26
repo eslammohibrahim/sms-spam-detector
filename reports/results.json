@@ -1,0 +1,123 @@
+{
+  "sizes": {
+    "train": 4127,
+    "val": 516,
+    "test": 516
+  },
+  "models": {
+    "Always ham": {
+      "val": {
+        "accuracy": 0.876,
+        "f1_spam": 0.0,
+        "precision_spam": 0.0,
+        "recall_spam": 0.0
+      }
+    },
+    "Naive Bayes (words)": {
+      "best_param": 0.1,
+      "val": {
+        "accuracy": 0.9903,
+        "f1_spam": 0.9593,
+        "precision_spam": 1.0,
+        "recall_spam": 0.9219
+      }
+    },
+    "Logistic Regression (words)": {
+      "best_param": 30,
+      "val": {
+        "accuracy": 0.9864,
+        "f1_spam": 0.9457,
+        "precision_spam": 0.9385,
+        "recall_spam": 0.9531
+      }
+    },
+    "Linear SVM (words)": {
+      "best_param": 3,
+      "val": {
+        "accuracy": 0.9884,
+        "f1_spam": 0.9516,
+        "precision_spam": 0.9833,
+        "recall_spam": 0.9219
+      }
+    },
+    "Linear SVM (characters)": {
+      "best_param": 0.1,
+      "val": {
+        "accuracy": 0.9922,
+        "f1_spam": 0.9677,
+        "precision_spam": 1.0,
+        "recall_spam": 0.9375
+      }
+    }
+  },
+  "picked": {
+    "model": "Linear SVM (characters)",
+    "param": 0.1
+  },
+  "test": {
+    "accuracy": 0.9903,
+    "f1_spam": 0.9606,
+    "precision_spam": 0.9683,
+    "recall_spam": 0.9531
+  },
+  "test_always_ham": {
+    "accuracy": 0.876,
+    "f1_spam": 0.0,
+    "precision_spam": 0.0,
+    "recall_spam": 0.0
+  },
+  "test_confusion": [
+    [
+      450,
+      2
+    ],
+    [
+      3,
+      61
+    ]
+  ],
+  "top_spam_words": [
+    "\u00a3",
+    "call",
+    "text",
+    "txt",
+    "free",
+    "2",
+    "150p",
+    "uk",
+    "to",
+    "your",
+    "mobile",
+    "www",
+    "ringtoneking",
+    "com",
+    "sms",
+    "stop",
+    "reply",
+    "service",
+    "18",
+    "chat"
+  ],
+  "top_ham_words": [
+    "i",
+    "me",
+    "my",
+    "ok",
+    "lt",
+    "gt",
+    "lt gt",
+    "that",
+    "he",
+    "then",
+    "da",
+    "k",
+    "its",
+    "it",
+    "how",
+    "at",
+    "home",
+    "later",
+    "come",
+    "can"
+  ]
+}
